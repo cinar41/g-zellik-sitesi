@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>SkinWise - Cilt Tipi Rehberi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SkinWise</h1>
+        <p>Cilt tipine göre akıllı güzellik önerileri</p>
+    </header>
+
+    <main>
+        <h2>Cilt Tipini Seç</h2>
+
+        <select id="skinType">
+            <option value="">-- Seçiniz --</option>
+            <option value="yagli">Yağlı Cilt</option>
+            <option value="kuru">Kuru Cilt</option>
+            <option value="karma">Karma Cilt</option>
+            <option value="hassas">Hassas Cilt</option>
+        </select>
+
+        <button onclick="onerileriGoster()">Önerileri Göster</button>
+
+        <div id="sonuc"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
